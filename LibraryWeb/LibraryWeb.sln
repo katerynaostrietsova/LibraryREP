@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LibraryWeb", "LibraryWeb.csproj", "{FEC3F28E-D612-4F21-A0B0-6DE066685B6C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FEC3F28E-D612-4F21-A0B0-6DE066685B6C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FEC3F28E-D612-4F21-A0B0-6DE066685B6C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FEC3F28E-D612-4F21-A0B0-6DE066685B6C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FEC3F28E-D612-4F21-A0B0-6DE066685B6C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {64A316BA-FACE-475B-B6CB-C9494CB20E83}
+	EndGlobalSection
+EndGlobal
